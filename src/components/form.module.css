@@ -1,0 +1,233 @@
+.page {
+  min-height: 100vh;
+  background-color: #030712;
+  color: #f1f5f9;
+  padding: 2.5rem 1rem;
+}
+
+.form {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.card {
+  background-color: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.sectionTitle {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #bcccec;
+  margin: 0 0 1rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.input,
+.inputDark,
+.select,
+.selectNarrow {
+  background-color: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+  color: #f1f5f9;
+  outline: none; 
+  transition: border-color 0.15s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.inputDark {
+  background-color: #111827;
+}
+
+.input:focus,
+.inputDark:focus,
+.select:focus,
+.selectNarrow:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.input::placeholder,
+.inputDark::placeholder {
+  color: #7a889c;
+}
+
+.select {
+  width: auto;
+}
+
+.selectNarrow {
+  width: 72px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.objetivoRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fieldLabel {
+  font-size: 13px;
+  color: #bcccec;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.objetivoRow .input {
+  flex: 1;
+  width: auto;
+}
+
+.constraintList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 0.75rem;
+}
+
+.constraintRow {
+  display: grid;
+  grid-template-columns: 1fr 72px 1fr auto;
+  gap: 8px;
+  align-items: end;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fieldHint {
+  font-size: 13px;
+  color: #bcccec;
+}
+
+.varList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 0.75rem;
+}
+
+.varCard {
+  background-color: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.varCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.varCardTitle {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #bcccec;
+}
+
+.varGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.btnAdd {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  padding: 8px 16px;
+  font-size: 13px;
+  color: #9ca3af;
+  background: transparent;
+  border: 1px dashed #374151;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.btnAdd:hover {
+  border-color: #3b82f6;
+  color: #60a5fa;
+}
+
+.btnDanger {
+  height: 36px;
+  padding: 0 11px;
+  font-size: 15px;
+  color: #f87171;
+  background: transparent;
+  border: 1px solid #7f1d1d;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+  align-self: end;
+}
+
+.btnDanger:hover {
+  background-color: #1c0a0a;
+}
+
+.btnDangerSm {
+  font-size: 12px;
+  color: #f87171;
+  background: transparent;
+  border: 1px solid #7f1d1d;
+  border-radius: 6px;
+  padding: 4px 10px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btnDangerSm:hover {
+  background-color: #1c0a0a;
+}
+
+.btnSubmit {
+  width: 100%;
+  padding: 12px;
+  background-color: #2563eb;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  letter-spacing: 0.03em;
+  transition: background-color 0.15s, transform 0.1s;
+}
+
+.btnSubmit:hover {
+  background-color: #3b82f6;
+}
+
+.btnSubmit:active {
+  transform: scale(0.98);
+}
+
+.brandTitle {
+  color: #ed5c5c;
+}
