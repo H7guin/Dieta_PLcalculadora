@@ -83,9 +83,11 @@ function Solver() {
                                     totalUsado += quantidade * coeficiente;
                                 });
 
+                                const total = Math.round(totalUsado)
                                 const tipo = Object.keys(constraintsSolver[nomeRestricao])[0];
                                 const limite = constraintsSolver[nomeRestricao][tipo];
-                                const diferenca = totalUsado - limite;
+                                const diferenc = totalUsado - limite;
+                                const diferenca = Math.round(diferenc)
                                 const pct = limite !== 0 ? Math.min(Math.abs(totalUsado / limite) * 100, 100) : 0;
                                 const isOver = diferenca > 0;
                                 const isExact = diferenca === 0;
@@ -98,7 +100,7 @@ function Solver() {
                                                 {isExact ? "Exato" : isOver ? `+${diferenca}` : diferenca}
                                             </span>
                                             <div className={styles.constraintMeta}>
-                                                <span>Qtd. Atingida: <strong>{totalUsado}</strong></span>
+                                                <span>Qtd. Atingida: <strong>{total}</strong></span>
                                                 <span>Qtd. Necessária: <strong>{limite}</strong></span>
                                                 <span>Diferença: <strong>{diferenca}</strong></span>
                                             </div>
